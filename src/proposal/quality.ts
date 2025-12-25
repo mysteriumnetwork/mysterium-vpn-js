@@ -9,4 +9,5 @@ export interface Quality {
   quality: number
   latency: number
   bandwidth: number
+  uptime?: number
 }
